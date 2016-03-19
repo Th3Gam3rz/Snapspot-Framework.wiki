@@ -4,6 +4,8 @@ The grid module allows you to create responsive grids that resize based on the w
 
 To start creating a responsive grid, you need to create a `div` which will contain all of the rows with the class `grid`. Now, you can start to add rows to your grid.
 
+`<div class='grid'></div>`
+
 ## Rows
 
 Rows are containers which are placed inside a Grid Container and hold Column Containers. To create a row, just place a `div` with the class `row` in your Grid Container. If you want to target mobile users with this row, add the class `mobile` to the div as well. If you want to go even further and support wider mobile displays, add the class `mobile-wide` instead of `mobile`.
