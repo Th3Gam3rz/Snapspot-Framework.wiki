@@ -15,3 +15,9 @@ Rows are containers which are placed inside a Grid Container and hold Column Con
 `<div class='row mobile'></div>`
 
 `<div class='row mobile-wide'></div>`
+
+## Columns
+
+Columns work very similar to most other CSS frameworks. The grid module is based around rows that compromise of 12 columns. These 12 columns can the be split up into different groups. For example, you could have columns in the order, 2-4-4-2. The only rule here is that the number of columns you specify must add up to 12 (or less, but preferably 12). To create a column, just place a `div` with the class `col-num` in a row, where `num` is the number of sections you want that column to take up. For the `num`, either the number or the word works. For example, `col-1` and `col-one` work the exact same way.
+
+_Tip: If you want to create a column that takes up the whole row then try using the class `col-full`!_
