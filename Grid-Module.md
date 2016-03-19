@@ -29,3 +29,7 @@ _Tip: If you want to create a column that takes up the whole row then try using 
 `<div class='col-one'></div>`
 
 `<div class='col-full'></div>`
+
+## Debugging
+
+If you want to debug your grid and see exactly where each column is without using an inspector then just add the class `col-debug` to any column div! This will create a black border on the left and right side of the column, and set the background colour to grey.
