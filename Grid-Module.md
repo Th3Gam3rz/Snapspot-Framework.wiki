@@ -1,0 +1,1 @@
+The grid module allows you to create responsive grids that resize based on the width of the browser window. A grid starts with a `grid` container, which contains one or several `row` containers which each contain multiple `col-*`.
