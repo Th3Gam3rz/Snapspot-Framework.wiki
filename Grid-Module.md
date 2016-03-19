@@ -1,5 +1,9 @@
 The grid module allows you to create responsive grids that resize based on the width of the browser window. A grid starts with a `grid` container, which contains one or several `row` containers which each contain multiple `col-*`.
 
+## Using the Grid Module on your Site
+
+To start using the grid module, just link the Core CSS and Grid CSS files in your `head` tag.
+
 ## The Grid Container
 
 To start creating a responsive grid, you need to create a `div` which will contain all of the rows with the class `grid`. Now, you can start to add rows to your grid.
