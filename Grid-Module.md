@@ -2,7 +2,7 @@ The grid module allows you to create responsive grids that resize based on the w
 
 ## Using the Grid Module on your Site
 
-To start using the grid module, just link the Core CSS and Grid CSS files in your `head` tag.
+To start using the grid module, just link the Core CSS (`snapspot.core.css`) and Grid CSS (`snapspot.grid.css`) files in your `head` tag.
 
 ## The Grid Container
 
