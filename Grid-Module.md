@@ -14,6 +14,8 @@ To start creating a responsive grid, you need to create a `div` which will conta
 
 Rows are containers which are placed inside a Grid Container and hold Column Containers. To create a row, just place a `div` with the class `row` in your Grid Container. If you want to target mobile users with this row, add the class `mobile` to the div as well. If you want to go even further and support wider mobile displays, add the class `mobile-wide` instead of `mobile`.
 
+_Tip: If you want to make columns' text justified when the display is narrow then add the class `mobile-justify` as well as `mobile-wide` or `mobile`!_
+
 `<div class='row'></div>`
 
 `<div class='row mobile'></div>`
